@@ -50,8 +50,15 @@ For self-deployment, download the `NanoKVM-USB-xxx-browser.zip` and serve it. Re
 
 Download the appropriate package for your operating system and install it.
 
-> For Linux users, a permission error may occur when connecting to the serial port.  
+> For Linux users, a permission error may occur when connecting to the serial port.
 > To resolve this, run `sudo usermod -a -G dialout $USER`, then log out and log back in or restart your system.
+
+### Python tooling
+
+For host-side automation or diagnostics you can use the Python helpers in
+[`python/`](python/). The directory ships with a serial transport abstraction
+and a Windows keyboard capture utility that mirrors the browser and desktop
+clients. Installation and usage instructions live in [`python/README.md`](python/README.md).
 
 ## Where to Buy
 
